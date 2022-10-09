@@ -14,7 +14,7 @@
 - [GDPR](https://github.com/san-sdk/sample/wiki/GDPR)
 
 ***Release Notes***
-- [ChangeLog](https://github.com/san-sdk/sample/blob/main/CHANGELOG.md)
+- [ChangeLog](https://github.com/san-sdk/sample/blob/master/CHANGELOG.md)
 
 ***FAQs***
 - [Error Code](https://github.com/san-sdk/sample/wiki/Error-Code)
