@@ -10,9 +10,6 @@
 - [Interstitial Ads](https://github.com/san-sdk/sample/wiki/Interstitial-Ads)
 - [Rewarded Video Ads](https://github.com/san-sdk/sample/wiki/Rewarded-Video-Ads)
 
-***About GDPR***
-- [GDPR](https://github.com/san-sdk/sample/wiki/GDPR)
-
 ***Release Notes***
 - [ChangeLog](https://github.com/san-sdk/sample/blob/master/CHANGELOG.md)
 
