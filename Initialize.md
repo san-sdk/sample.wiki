@@ -15,6 +15,52 @@ public class MyApplication extends MultiDexApplication {
     }
 }
 ```
+### EU Consent and GDPR
+What is GDPR, please refer to [General Data Protection Regulation (GDPR)](https://gdpr.eu/tag/gdpr/)
+
+If the user agrees to the GDPR agreement
+```java
+public class MyApplication extends MultiDexApplication {
+
+    @Override
+    public void onCreate() {
+        super.onCreate();
+        if (isMainProcess) {
+            SanAdSdk.notifyConsentStatus(context, true);
+            SanAdSdk.init(this);
+        }
+    }
+}
+```
+else
+```java
+public class MyApplication extends MultiDexApplication {
+
+    @Override
+    public void onCreate() {
+        super.onCreate();
+        if (isMainProcess) {
+            SanAdSdk.notifyConsentStatus(context, false);
+            SanAdSdk.init(this);
+        }
+    }
+}
+```
+
+**If your application is aimed at users other than EU users, you need to call**
+```java
+public class MyApplication extends MultiDexApplication {
+
+    @Override
+    public void onCreate() {
+        super.onCreate();
+        if (isMainProcess) {
+            SanAdSdk.notifyConsentStatus(context, true);   // important
+            SanAdSdk.init(this);
+        }
+    }
+}
+```
 
 ## Configure Ad Placement in Your App
 
