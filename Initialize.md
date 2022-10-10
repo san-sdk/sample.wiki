@@ -46,6 +46,7 @@ public class MyApplication extends MultiDexApplication {
     }
 }
 ```
+> `SanAdSdk.notifyConsentStatus(Context, boolean)` This method can be called multiple times at any time. Especially when the user's permission status has changed, it can be called again.
 
 **If your application is aimed at users other than EU users, you need to call**
 ```java
