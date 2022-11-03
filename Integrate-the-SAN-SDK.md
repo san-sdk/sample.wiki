@@ -19,7 +19,7 @@ repositories {
 dependencies {
     // ... other project dependencies
     // important: must call SanAdSdk#notifyConsentStatus(true) after the user agree with privacy police. The SDK will collect 'gaid' for ads after you called this method.
-    api "com.myadsget:san-sdk:3.12.6.+"// SAN sdk
+    api "com.myadsget:san-sdk:3.12.7.2"// SAN sdk
 }
 ```
 
