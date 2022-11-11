@@ -9,6 +9,7 @@
 
 The SAN Open SDK is available as an AAR via mavenCentral.To add the san-sdk dependency, open your project and update the app module’s `build.gradle` to have the following `repositories` and `dependencies`:
 
+
 ```groovy
 repositories {
     // ... other project repositories
@@ -18,10 +19,10 @@ repositories {
 
 dependencies {
     // ... other project dependencies
-    // important: must call SanAdSdk#notifyConsentStatus(true) after the user agree with privacy police. The SDK will collect 'gaid' for ads after you called this method.
-    api "com.myadsget:san-sdk:3.12.7.2"// SAN sdk
+    api "com.myadsget:san-sdk:${LATEST_VERSION}"
 }
 ```
+> You should get the LATEST_VERSION from [CHANGELOG](https://github.com/san-sdk/sample/blob/master/CHANGELOG.md)
 
 To support Java 8, add the language feature support:
 
