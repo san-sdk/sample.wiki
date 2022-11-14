@@ -20,7 +20,6 @@
 - [AdColony](https://github.com/san-sdk/sample/wiki/Mediation-AdColony)
 - [AdMob](https://github.com/san-sdk/sample/wiki/Mediation-AdMob)
 - [AppLovin](https://github.com/san-sdk/sample/wiki/Mediation-AppLovin)
-- [FacebookAudienceNetwork](https://github.com/san-sdk/sample/wiki/Mediation-FacebookAudienceNetwork)
 - [Fyber](https://github.com/san-sdk/sample/wiki/Mediation-Fyber)
 - [IronSource](https://github.com/san-sdk/sample/wiki/Mediation-IronSource)
 - [Mintegral](https://github.com/san-sdk/sample/wiki/Mediation-Mintegral)
