@@ -1,3 +1,5 @@
+## SAN Error Code
+
 | error code | Reason                            |
 | ---------- | --------------------------------- |
 | 1000       | Network Error                     |
@@ -22,5 +24,18 @@
 | 4020       | The placement load too many times |
 | 4021       | The spot id load too many times   |
 | 5001       | Medaition adapters error          |
+
+
+## Adapters Error Code
+For more Meta error information, please check: [Meta Error Code](https://developers.facebook.com/docs/audience-network/setting-up/test/checklist-errors)
+
+For more Admob error information, please check: [Admob Error Code](https://support.google.com/admob/thread/3494603?hl=en)
+
+For more AppLovin error information, please check: [AppLovin error code](https://dash.applovin.com/documentation/mediation/android/getting-started/errorcodes)
+
+For more Mintegral error information, please see: [Mintegral Error Code](http://cdn-adn.rayjump.com/cdn-adn/v2/markdown_v2/index.html?file=sdk-m_sdk-android&lang=en)
+
+
+For more Ironsource error information, please check: [Ironsource Error Code](https://developers.ironsrc.com/ironsource-mobile/android/advanced-settings/#step-4)
 
 
