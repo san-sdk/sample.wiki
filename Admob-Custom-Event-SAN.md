@@ -44,7 +44,7 @@ repositories {
 dependencies {
     // ... other project dependencies
     implementation "com.myadsget:admob-san:20.4.0+"// Admob Custom SAN(Admob Version 20.2.0)
-    implementation "com.myadsget:san-sdk:3.12.6.+"// SAN sdk
+    implementation "com.myadsget:san-sdk:3.12.7.+"// SAN sdk
 }
 ```
 
