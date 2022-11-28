@@ -47,26 +47,23 @@ Add the Pangle key to meta-data in <application>
 #### Step 3.Display Native Ads
 If you need to use NativeAd, You should use [SANNativeAdRenderer](https://github.com/san-sdk/sample/wiki/SANNativeAdRenderer) , which has been adapted to adpaters' native advertising requirements.
 
-#### Step 4.If you use shrinkresource, please add Pangle resource file to your whitelist.
+#### Step 4.If you use shrinkresource or andResguard or aabResguard, please add resource file to your whitelist.
 ```xml
-<?xml version="1.0" encoding="utf-8"?>
-<resources xmlns:tools="http://schemas.android.com/tools"
-    tools:keep="@layout/tt_*,
-    @layout/notification_*,
-    @anim/tt_*,
-    @drawable/tt_*,
-    @string/tt_*,
-    @color/tt_*,
-    @string/ad*,
-    @string/star_*,
-    @dimen/tt_*,
-    @integer/tt_*,
-    @style/tt_*,
-    @style/Theme.Dialog.TT_*,
-    @style/tt_*,
-    @style/quick_*,
-    @style/EditTextStyle*"
-    @attr/tt_*"/>
+R.layout.notification_*
+R.anim.tt_*
+R.drawable.tt_*
+R.string.tt_*
+R.color.tt_*
+R.string.ad*
+R.string.star_*
+R.dimen.tt_*
+R.integer.tt_*
+R.style.tt_*
+R.style.Theme.Dialog.TT_*
+R.style.tt_*
+R.style.quick_*
+R.style.EditTextStyle*
+R.attr.tt_*
 ```
 
 ## ChangeLog
