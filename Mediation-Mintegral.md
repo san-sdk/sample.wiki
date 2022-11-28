@@ -48,7 +48,7 @@ Add the Mingegral AppKey and AppID to meta-data in <application>
 #### Step 3.Display Native Ads
 If you need to use NativeAd, You should use [SANNativeAdRenderer](https://github.com/san-sdk/sample/wiki/SANNativeAdRenderer) , which has been adapted to adpaters' native advertising requirements.
 
-#### Step 4.If you use shrinkresource, please add Pangle resource file to your whitelist.
+#### Step 4.If you use shrinkresource or andResguard or aabResguard, please add resource file to your whitelist.
 ```
 R.string.mintegral_*
 R.drawable.mintegral_*
