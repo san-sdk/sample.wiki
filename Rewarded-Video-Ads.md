@@ -26,7 +26,7 @@ rewardedAd.setAdLoadListener(new IAdListener.AdLoadListener() {
 rewardedAd.setAdActionListener(new IAdListener.AdActionListener() {
     @Override
     public void onAdImpressionError(AdError error) {
-
+        // Called when a rewarded video show failed.
     }
 
     @Override
