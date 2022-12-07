@@ -47,6 +47,7 @@ rewardedAd.setAdActionListener(new IAdListener.AdActionListener() {
     @Override
     public void onAdClosed(boolean hasRewarded) {
         // Called when a rewarded video is closed.
+        // If hasRewarded is true, the user has won the award
     }
 });
 rewardedAd.load();//Request ad
