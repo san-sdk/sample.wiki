@@ -34,7 +34,6 @@
 
 ***Displaying Ads with Custom***
 - [Admob Custom Event SAN](https://github.com/san-sdk/sample/wiki/Admob-Custom-Event-SAN)
-- [Mopub Custom SAN SDK](https://github.com/san-sdk/sample/wiki/Mopub-Custom-SAN-SDK)
 - [Max Mediation Custom SAN SDK](https://github.com/san-sdk/sample/wiki/Max-Mediation-Custom-SAN-SDK)
 
 
