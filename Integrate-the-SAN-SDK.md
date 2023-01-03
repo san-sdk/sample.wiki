@@ -19,7 +19,7 @@ repositories {
 
 dependencies {
     // ... other project dependencies
-    api "com.myadsget:san-sdk:${LATEST_VERSION}"
+    api "com.myadsget:san-ex-sdk:${LATEST_VERSION}"
 }
 ```
 > You should get the LATEST_VERSION from [CHANGELOG](https://github.com/san-sdk/sample/blob/master/CHANGELOG.md)
