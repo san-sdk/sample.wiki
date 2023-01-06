@@ -49,6 +49,9 @@ Vungle Version:`6.10.2`<Br/>
 
 - Support [Test Suite](https://github.com/san-sdk/sample/wiki/Test-Suite)
 
+### 6.12.0.0(9.15-2022)
+SAN Version:`3.12.6.1`<Br/>
+Vungle Version:`6.12.0`
 
 ### 6.10.2.0（11.22-2021）
 SAN Version:`3.2.0.5`<Br/>
