@@ -43,6 +43,9 @@ Add the UnityAds key to meta-data in <application>
 ```
 
 ## ChangeLog
+### 4.4.0.0(2.1-2023)
+UnityAds Version:`4.4.0`<Br/>
+
 ### 4.3.0.0(8.25-2022)
 SAN Version:`3.12.6.1`<Br/>
 UnityAds Version:`4.3.0`<Br/>
