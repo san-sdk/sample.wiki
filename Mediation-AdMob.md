@@ -49,11 +49,11 @@ If you need to use NativeAd, You should use [SANNativeAdRenderer](https://github
 ## ChangeLog
 
 ### 21.1.0.2（1.18-2023）
+**SAN version need >=3.13.1.1**<Br/>
 SAN Version:`3.13.1.1`<Br/>
 Admob Version:`21.1.0`<Br/>
 
 ### 21.1.0.0(9.15-2022)
-SAN Version:`3.12.6.1`<Br/>
 Admob Version:`21.1.0`<Br/>
 
 - Support Android 12
