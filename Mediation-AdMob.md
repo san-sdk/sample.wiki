@@ -53,6 +53,10 @@ Admob Version:`21.1.0`<Br/>
 
 - Support Android 12
 
+### 21.1.0.2（1.18-2023）
+SAN Version:`3.13.1.1`<Br/>
+Admob Version:`21.1.0`<Br/>
+
 ### 20.4.0.0(8.25-2022)
 SAN Version:`3.12.6.1`<Br/>
 Admob Version:`20.4.0`<Br/>
