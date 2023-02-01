@@ -67,6 +67,10 @@ R.attr.tt_*
 ```
 
 ## ChangeLog
+### 4.7.0.5.1（1.18-2023）
+SAN Version:`3.13.1.1`<Br/>
+Pangle Version:`4.7.0.5`<Br/>
+
 ### 4.5.0.0（8.25-2022）
 SAN Version:`3.12.6.1`<Br/>
 Pangle Version:`4.5.0.6`<Br/>
