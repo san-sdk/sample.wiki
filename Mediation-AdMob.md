@@ -26,7 +26,7 @@ repositories {
 
 dependencies {
     // ... other project dependencies
-    implementation "com.myadsget:mediation-admob:21.1.0.+"// SAN mediation sdk
+    implementation "com.myadsget:mediation-admob:21.1.0.0"// SAN mediation sdk
 }
 ```
 
