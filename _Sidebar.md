@@ -5,6 +5,7 @@
 - [Initialize](https://github.com/san-sdk/sample/wiki/Initialize)
 
 ***Ad Formats***
+- [App Open Ads](https://github.com/san-sdk/sample/wiki/App-Open-Ads)
 - [Banner Ads](https://github.com/san-sdk/sample/wiki/Banner-Ads)
 - [Native Ads](https://github.com/san-sdk/sample/wiki/Native-Ads)
 - [Interstitial Ads](https://github.com/san-sdk/sample/wiki/Interstitial-Ads)
