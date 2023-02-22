@@ -88,6 +88,27 @@
 ```
 
 - Use the SANNativeAdRenderer,It ADAPTS to the mediation adapter
+> - version >= 3.13.9.1
+```
+private void renderNativeAdForMediation(SANNativeAd nativeAd) {
+        if (mNativeContainer == null)
+            return;
+        mNativeContainer.removeAllViews();
+
+        SViewBinder builder = new SViewBinder.Builder(R.layout.ad_native_layout_mediation)
+                .iconImageId(R.id.native_icon_image)
+                .mainImageId(R.id.native_main_image)
+                .titleId(R.id.native_title)
+                .textId(R.id.native_text)
+                .callToActionId(R.id.native_button)
+                .build();
+        SANNativeAdRenderer adRenderer = new SANNativeAdRenderer(builder);
+        View adView = adRenderer.createAdView(this, nativeAd.getNativeAd(), null);
+        adRenderer.renderAdView(adView, nativeAd.getNativeAd());
+        mNativeContainer.addView(adView);
+    }
+```
+> - version < 3.13.9.1
 
 ```
 private void renderNativeAdForMediation(SANNativeAd nativeAd) {
