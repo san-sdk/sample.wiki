@@ -44,6 +44,10 @@ Add the PubNative key to meta-data in <application>
 
 
 ## ChangeLog
+### 2.14.0.2（8.25-2022）
+SAN Version:`3.13.9.1`<Br/>
+PubNative Version:`2.14.0`<Br/>
+
 ### 2.14.0.0（8.25-2022）
 SAN Version:`3.12.6.1`<Br/>
 PubNative Version:`2.14.0`<Br/>
