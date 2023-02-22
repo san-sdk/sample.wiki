@@ -88,7 +88,7 @@
 ```
 
 - Use the SANNativeAdRenderer,It ADAPTS to the mediation adapter
-> - version >= 3.13.9.1
+### version >= 3.13.9.1
 ```
 private void renderNativeAdForMediation(SANNativeAd nativeAd) {
         if (mNativeContainer == null)
@@ -108,7 +108,7 @@ private void renderNativeAdForMediation(SANNativeAd nativeAd) {
         mNativeContainer.addView(adView);
     }
 ```
-> - version < 3.13.9.1
+### version < 3.13.9.1
 
 ```
 private void renderNativeAdForMediation(SANNativeAd nativeAd) {
