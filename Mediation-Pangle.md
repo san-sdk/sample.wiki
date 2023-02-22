@@ -27,7 +27,7 @@ repositories {
 
 dependencies {
     // ... other project dependencies
-    implementation "com.myadsget:mediation-pangle:4.5.0.+"// SAN mediation sdk
+    implementation "com.myadsget:mediation-pangle:4.7.0.+"// SAN mediation sdk
 }
 ```
 
