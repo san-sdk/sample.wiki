@@ -7,7 +7,7 @@ App open ads are a special ad format intended for publishers wishing to monetize
 1. Already has a **PlacementId** using the format `Splash`.
 2. Follow our steps to [Integrate the SAN SDK](https://github.com/san-sdk/sample/wiki/Integrate-the-SAN-SDK) into your project.
 3. Integrated the SAN Ad SDK
-4. SDK version should >= 3.13.1.2
+4. SDK version >= 3.13.1.2
 
 ## Load App Open Ads in Your App
 ```java
