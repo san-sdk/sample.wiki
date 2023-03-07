@@ -50,10 +50,13 @@ If you need to use NativeAd, You should use [SANNativeAdRenderer](https://github
 
 #### Step 4.If you use shrinkresource or andResguard or aabResguard, please add resource file to your whitelist.
 ```
-R.string.mintegral_*
-R.drawable.mintegral_*
-R.layout.mintegral_*
-R.id.mintegral_*
+"R.string.mbridge*",
+"R.layout.mbridge*",
+"R.drawable.mbridge*",
+"R.anim.mbridge*",
+"R.color.mbridge*",
+"R.style.mbridge*",
+"R.id.mbridge*"
 ```
 
 ## ChangeLog
