@@ -18,14 +18,12 @@ splashAd.setAdLoadListener(new IAdListener.AdLoadListener() {
     @Override
     public void onAdLoaded(SANAd adWrapper) {
         // Called when the ad for the given placementId has loaded and is ready to be shown.
-        splashAd.show(currentActivity);
     }
 
     @Override
     public void onAdLoadError(AdError adError) {
         // Called when a ad fails to load for the given placementId. 
         // You can route to your main page when an error occured.
-        startToMainPage();
     }
 });
 splashAd.setAdActionListener(new IAdListener.AdActionListener() {
@@ -52,8 +50,13 @@ splashAd.setAdActionListener(new IAdListener.AdActionListener() {
     @Override
     public void onAdClosed(boolean hasRewarded) {
         // Called when a splash ad is closed.
-        startToMainPage();
     }
 });
 splashAd.load();//Request Ad
 ```
+
+## Step 2. Display Ad
+```
+splashAd.show();
+```
+
