@@ -9,7 +9,7 @@ App open ads are a special ad format intended for publishers wishing to monetize
 3. Integrated the SAN Ad SDK
 4. SDK version >= 3.13.1.2
 
-## Load App Open Ads in Your App
+## Step 1.Load App Open Ads in Your App
 ```java
 SANSplashAd splashAd = new SANSplashAd(context, placementId);
 splashAd.setMute(true);// Set the video to play on mute by default
