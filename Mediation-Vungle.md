@@ -43,6 +43,10 @@ Add the Vungle key to meta-data in <application>
 ```
 
 ## ChangeLog
+### 6.12.0.1(5.11-2023)
+SAN Version:`3.13.9.12`<Br/>
+Vungle Version:`6.12.0`
+
 
 ### 6.12.0.0(9.15-2022)
 SAN Version:`3.12.6.1`<Br/>
