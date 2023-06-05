@@ -20,8 +20,8 @@ repositories {
 
 dependencies {
     // ... other project dependencies
-    implementation "com.myadsget:san-sdk:3.12.+"// SAN sdk
-    implementation "com.myadsget:max-san:11.3.3.+"// Max Custom SAN adapter
+    implementation "com.myadsget:san-sdk:3.13.+"// SAN sdk
+    implementation "com.myadsget:max-san:11.7.1.+"// Max Custom SAN adapter
 }
 ```
 
