@@ -24,7 +24,6 @@
 - [Fyber](https://github.com/san-sdk/sample/wiki/Mediation-Fyber)
 - [IronSource](https://github.com/san-sdk/sample/wiki/Mediation-IronSource)
 - [Mintegral](https://github.com/san-sdk/sample/wiki/Mediation-Mintegral)
-- [MoPub](https://github.com/san-sdk/sample/wiki/Mediation-MoPub)
 - [Pangle](https://github.com/san-sdk/sample/wiki/Mediation-Pangle)
 - [PubNative](https://github.com/san-sdk/sample/wiki/Mediation-PubNative)
 - [UnityAds](https://github.com/san-sdk/sample/wiki/Mediation-UnityAds)
